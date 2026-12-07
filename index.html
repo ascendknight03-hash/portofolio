@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Alfio Acneilsen — Keahlian Frontend, Backend, Database, dan Desain." />
+  <title>Alfio Acneilsen — Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Beranda Alfio Acneilsen">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Alfio Acneilsen</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#blog">Blog</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Ubah tema tampilan"
+          title="Ubah tema"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="tentang">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Portofolio Pribadi</span>
+          <h1>Halo, saya <span class="accent-text">Alfio Acneilsen</span>.</h1>
+          <p class="hero-desc">
+            Saya berfokus pada pengembangan web dari sisi tampilan hingga server, pengelolaan basis data, serta perancangan desain antarmuka dan visual digital.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#keahlian" class="btn btn-primary">Lihat Keahlian</a>
+            <a
+              href="https://daffaabdurrasyidblog.wordpress.com/2026/10/25/kewarganegaraankel4/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Blog Kelompok 4
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+
+          <dl class="quick-stats" aria-label="Ringkasan keahlian">
+            <div class="stat-item">
+              <dt>Bidang</dt>
+              <dd>4 Kategori</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Alat Dikuasai</dt>
+              <dd>10 Teknologi</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Fokus</dt>
+              <dd>Web &amp; Desain</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <div class="photo-frame">
+            <img
+              src="./assets/profile.jpg"
+              alt="Foto profil Alfio Acneilsen"
+              class="profile-photo"
+              width="420"
+              height="480"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="keahlian">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Keahlian &amp; Alat</span>
+            <h2>Teknologi yang Saya Kuasai</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter kategori keahlian">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+            <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend</button>
+            <button type="button" class="filter-btn" data-filter="database" role="tab" aria-selected="false">Database</button>
+            <button type="button" class="filter-btn" data-filter="desain" role="tab" aria-selected="false">Desain</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Frontend -->
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-badge badge-frontend">Frontend</span>
+              <span class="skill-code">&lt;/&gt;</span>
+            </div>
+            <h3>HTML</h3>
+            <p>Menyusun struktur halaman web semantik yang rapi, mudah diakses, dan SEO-friendly.</p>
+          </article>
+
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-badge badge-frontend">Frontend</span>
+              <span class="skill-code">#{}</span>
+            </div>
+            <h3>CSS</h3>
+            <p>Mengatur tata letak responsif dengan Flexbox, Grid, serta animasi dan tema visual modern.</p>
+          </article>
+
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-top">
+              <span class="skill-badge badge-frontend">Frontend</span>
+              <span class="skill-code">JS</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Membangun interaktivitas halaman, manipulasi DOM, dan logika aplikasi di sisi klien.</p>
+          </article>
+
+          <!-- Backend -->
+          <article class="skill-card" data-category="backend">
+            <div class="skill-top">
+              <span class="skill-badge badge-backend">Backend</span>
+              <span class="skill-code">PY</span>
+            </div>
+            <h3>Python</h3>
+            <p>Mengembangkan logika backend, otomasi, dan pemrosesan data yang terstruktur.</p>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <div class="skill-top">
+              <span class="skill-badge badge-backend">Backend</span>
+              <span class="skill-code">API</span>
+            </div>
+            <h3>Flask</h3>
+            <p>Membangun web server ringan, routing, template dinamis, dan REST API menggunakan Python.</p>
+          </article>
+
+          <!-- Database -->
+          <article class="skill-card" data-category="database">
+            <div class="skill-top">
+              <span class="skill-badge badge-database">Database</span>
+              <span class="skill-code">SQL</span>
+            </div>
+            <h3>MySQL</h3>
+            <p>Merancang skema tabel relasional, relasi antar data, dan kueri SQL untuk aplikasi web.</p>
+          </article>
+
+          <article class="skill-card" data-category="database">
+            <div class="skill-top">
+              <span class="skill-badge badge-database">Database</span>
+              <span class="skill-code">DB</span>
+            </div>
+            <h3>MariaDB</h3>
+            <p>Mengelola basis data relasional open-source yang cepat dan kompatibel dengan ekosistem SQL.</p>
+          </article>
+
+          <article class="skill-card" data-category="database">
+            <div class="skill-top">
+              <span class="skill-badge badge-database">Database</span>
+              <span class="skill-code">LITE</span>
+            </div>
+            <h3>SQLite</h3>
+            <p>Menyimpan data lokal berbasis berkas secara ringkas untuk pengembangan dan aplikasi ringan.</p>
+          </article>
+
+          <!-- Desain -->
+          <article class="skill-card" data-category="desain">
+            <div class="skill-top">
+              <span class="skill-badge badge-desain">Desain</span>
+              <span class="skill-code">UI</span>
+            </div>
+            <h3>Figma</h3>
+            <p>Membuat wireframe, desain antarmuka (UI), komponen reusable, dan prototipe interaktif.</p>
+          </article>
+
+          <article class="skill-card" data-category="desain">
+            <div class="skill-top">
+              <span class="skill-badge badge-desain">Desain</span>
+              <span class="skill-code">GFX</span>
+            </div>
+            <h3>Canva</h3>
+            <p>Merancang materi visual, poster, presentasi, dan aset grafis dengan cepat dan konsisten.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="blog">
+      <div class="container">
+        <div class="blog-card">
+          <div class="blog-info">
+            <span class="section-kicker">Tulisan &amp; Kolaborasi</span>
+            <h2>Blog Kelompok 4 — Kewarganegaraan</h2>
+            <p>
+              Kunjungi artikel kolaborasi Kelompok 4 mengenai topik Kewarganegaraan di WordPress untuk membaca pembahasan lengkapnya.
+            </p>
+            <p class="blog-url" title="Tautan Blog Kelompok 4">
+              daffaabdurrasyidblog.wordpress.com/2026/10/25/kewarganegaraankel4/
+            </p>
+          </div>
+          <div class="blog-action">
+            <a
+              href="https://daffaabdurrasyidblog.wordpress.com/2026/10/25/kewarganegaraankel4/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Buka Blog Kelompok 4
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow"></span> Alfio Acneilsen. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+      <a href="#top" class="back-top">Kembali ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
