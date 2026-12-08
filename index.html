@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portofolio Alfio Acneilsen — Keahlian Frontend, Backend, Database, dan Desain." />
+  <meta name="description" content="Portofolio Alfio Acneilsen — Keahlian, Proyek 2026 (RPL, Jaringan Komputer, Pemrograman Web), dan Mata Kuliah Kewarganegaraan." />
   <title>Alfio Acneilsen — Portofolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,7 +21,8 @@
       <nav class="nav-links" aria-label="Navigasi utama">
         <a href="#tentang">Tentang</a>
         <a href="#keahlian">Keahlian</a>
-        <a href="#blog">Blog</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#matakuliah">Mata Kuliah</a>
       </nav>
 
       <div class="nav-actions">
@@ -55,7 +56,8 @@
           </p>
 
           <div class="hero-cta">
-            <a href="#keahlian" class="btn btn-primary">Lihat Keahlian</a>
+            <a href="#proyek" class="btn btn-primary">Lihat Proyek 2026</a>
+            <a href="#keahlian" class="btn btn-secondary">Lihat Keahlian</a>
             <a
               href="https://daffaabdurrasyidblog.wordpress.com/2026/10/25/kewarganegaraankel4/"
               target="_blank"
@@ -69,18 +71,18 @@
             </a>
           </div>
 
-          <dl class="quick-stats" aria-label="Ringkasan keahlian">
-            <div class="stat-item">
-              <dt>Bidang</dt>
-              <dd>4 Kategori</dd>
-            </div>
+          <dl class="quick-stats" aria-label="Ringkasan portofolio">
             <div class="stat-item">
               <dt>Alat Dikuasai</dt>
               <dd>10 Teknologi</dd>
             </div>
             <div class="stat-item">
-              <dt>Fokus</dt>
-              <dd>Web &amp; Desain</dd>
+              <dt>Proyek 2026</dt>
+              <dd>3 Karya</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Mata Kuliah</dt>
+              <dd>Kewarganegaraan</dd>
             </div>
           </dl>
         </div>
@@ -213,14 +215,171 @@
       </div>
     </section>
 
-    <section class="section" id="blog">
+    <section class="section" id="proyek">
       <div class="container">
-        <div class="blog-card">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Portofolio Proyek</span>
+            <h2>Proyek Perkuliahan 2026</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter kategori proyek">
+            <button type="button" class="project-filter-btn active" data-project-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="project-filter-btn" data-project-filter="rpl" role="tab" aria-selected="false">RPL</button>
+            <button type="button" class="project-filter-btn" data-project-filter="jaringan" role="tab" aria-selected="false">Jaringan Komputer</button>
+            <button type="button" class="project-filter-btn" data-project-filter="pemweb" role="tab" aria-selected="false">Pemrograman Web</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: RPL 2026 -->
+          <article class="project-card" data-project-category="rpl">
+            <button
+              type="button"
+              class="project-thumb"
+              data-lightbox-src="./assets/project-rpl-operbuku.png"
+              data-lightbox-title="OperBuku — Project RPL 2026"
+              aria-label="Perbesar tampilan Project RPL 2026 OperBuku"
+            >
+              <img
+                src="./assets/project-rpl-operbuku.png"
+                alt="Tampilan aplikasi web OperBuku untuk bertukar bahan ajar kampus"
+                loading="lazy"
+              />
+              <span class="thumb-zoom" aria-hidden="true">Perbesar</span>
+            </button>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="skill-badge badge-backend">RPL</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>OperBuku — Ruang Bertukar Bahan Ajar</h3>
+              <p>
+                Aplikasi web pertukaran buku, diktat, dan modul kuliah antarmahasiswa dengan pilihan hibah, barter, atau beli serta fitur titipkan buku.
+              </p>
+              <div class="project-actions">
+                <a
+                  href="https://project-rpl-oper-buku.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  Buka Website
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-lightbox-src="./assets/project-rpl-operbuku.png"
+                  data-lightbox-title="OperBuku — Project RPL 2026"
+                >
+                  Pratinjau
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Jaringan Komputer 2026 -->
+          <article class="project-card" data-project-category="jaringan">
+            <button
+              type="button"
+              class="project-thumb project-thumb-contain"
+              data-lightbox-src="./assets/project-jarkom.png"
+              data-lightbox-title="Topologi Jaringan & WiFi — Project Jaringan Komputer 2026"
+              aria-label="Perbesar diagram Project Jaringan Komputer 2026"
+            >
+              <img
+                src="./assets/project-jarkom.png"
+                alt="Diagram topologi Cisco Packet Tracer dengan dua router, switch, server, PC, access point, dan laptop"
+                loading="lazy"
+              />
+              <span class="thumb-zoom" aria-hidden="true">Perbesar</span>
+            </button>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="skill-badge badge-frontend">Jaringan Komputer</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>Topologi Jaringan Multi-Subnet &amp; WiFi</h3>
+              <p>
+                Simulasi topologi jaringan pada Cisco Packet Tracer yang menghubungkan dua segmen jaringan (192.168.10.0/24 dan 192.168.20.0/24), server, serta access point nirkabel (SSID: AlfiWiFi).
+              </p>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-lightbox-src="./assets/project-jarkom.png"
+                  data-lightbox-title="Topologi Jaringan & WiFi — Project Jaringan Komputer 2026"
+                >
+                  Lihat Topologi
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Pemrograman Web 2026 -->
+          <article class="project-card" data-project-category="pemweb">
+            <button
+              type="button"
+              class="project-thumb"
+              data-lightbox-src="./assets/project-pemweb-tukangku.png"
+              data-lightbox-title="TukangKu Dashboard Mitra — Project Pemrograman Web 2026"
+              aria-label="Perbesar tampilan Project Pemrograman Web 2026 TukangKu"
+            >
+              <img
+                src="./assets/project-pemweb-tukangku.png"
+                alt="Tampilan Dashboard Mitra TukangKu yang menampilkan ringkasan pesanan dan katalog layanan"
+                loading="lazy"
+              />
+              <span class="thumb-zoom" aria-hidden="true">Perbesar</span>
+            </button>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="skill-badge badge-desain">Pemrograman Web</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>TukangKu — Dashboard Mitra Jasa</h3>
+              <p>
+                Aplikasi web ruang kerja mitra untuk mengelola katalog layanan jasa serta memantau pesanan baru, pesanan aktif, dan riwayat pesanan pelanggan.
+              </p>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-lightbox-src="./assets/project-pemweb-tukangku.png"
+                  data-lightbox-title="TukangKu Dashboard Mitra — Project Pemrograman Web 2026"
+                >
+                  Pratinjau
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="matakuliah">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Mata Kuliah</span>
+            <h2>Mata Kuliah Kewarganegaraan</h2>
+          </div>
+        </div>
+
+        <div class="blog-card" id="blog">
           <div class="blog-info">
-            <span class="section-kicker">Tulisan &amp; Kolaborasi</span>
-            <h2>Blog Kelompok 4 — Kewarganegaraan</h2>
+            <div class="course-tags">
+              <span class="skill-badge badge-database">Mata Kuliah Kewarganegaraan</span>
+              <span class="project-year">Kelompok 4 • 2026</span>
+            </div>
+            <h3>Blog Kelompok 4 — Kewarganegaraan</h3>
             <p>
-              Kunjungi artikel kolaborasi Kelompok 4 mengenai topik Kewarganegaraan di WordPress untuk membaca pembahasan lengkapnya.
+              Dokumentasi tugas dan artikel kolaborasi Kelompok 4 pada mata kuliah Kewarganegaraan yang membahas isu kewarganegaraan di WordPress.
             </p>
             <p class="blog-url" title="Tautan Blog Kelompok 4">
               daffaabdurrasyidblog.wordpress.com/2026/10/25/kewarganegaraankel4/
@@ -243,6 +402,19 @@
       </div>
     </section>
   </main>
+
+  <div class="lightbox" id="imageLightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <h3 id="lightboxTitle">Pratinjau Proyek</h3>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup pratinjau">&times;</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div class="container footer-inner">
