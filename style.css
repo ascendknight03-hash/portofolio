@@ -673,6 +673,84 @@ h2 {
   opacity: 0.85;
 }
 
+/* Non-Akademik Card */
+.activity-card {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) 1.35fr;
+  align-items: stretch;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.activity-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 240px;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--border);
+  background: var(--bg-elevated);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.activity-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s ease;
+}
+
+.activity-thumb:hover img {
+  transform: scale(1.03);
+}
+
+.activity-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.activity-info h3 {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.2vw, 1.6rem);
+  letter-spacing: -0.02em;
+}
+
+.activity-desc {
+  margin: 0.7rem 0 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.activity-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 0 0 1.35rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.activity-meta-item dt {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 0.2rem;
+}
+
+.activity-meta-item dd {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
 /* Footer */
 .footer {
   margin-top: 2rem;
@@ -721,6 +799,21 @@ h2 {
   .photo-frame {
     width: min(280px, 100%);
   }
+
+  .activity-card {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-thumb {
+    aspect-ratio: 16 / 10;
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .activity-info {
+    padding: 1.5rem;
+  }
 }
 
 @media (max-width: 560px) {
@@ -738,5 +831,10 @@ h2 {
 
   .blog-card {
     padding: 1.4rem;
+  }
+
+  .activity-meta {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
   }
 }
